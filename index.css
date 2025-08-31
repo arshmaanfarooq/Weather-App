@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#divmain1{
+    height: 99.9%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(#2E335A, #1C1B33);
+}
+
+#main2{
+    height: 100%;
+    background-image: url("./img/Image (1).png") ;
+    background-size: cover;
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+    overflow: hidden;
+}
+input{
+    margin-top: 50px;
+    height: 30px;
+    width: 240px;
+    font-size: larger;
+    text-align: center;
+    font-weight: 500;
+    font-style: italic;
+}
+
+#img1{
+   width: 380px;
+   height: 300px;
+}
+
+#input{
+    display: flex;
+
+}
+
+#imgwe{
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
